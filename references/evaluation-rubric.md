@@ -55,7 +55,10 @@ Report grant titles, years, role if available, and source. If no grant is found,
 Judge venues by field, not by a single global list.
 
 For AI/ML:
-NeurIPS, ICML, ICLR, AAAI, IJCAI, AISTATS, UAI, KDD, WWW, WSDM.
+NeurIPS, ICML, ICLR, AAAI, IJCAI, AISTATS, UAI, KDD, WWW, WSDM, AAMAS.
+
+For multi-agent systems and algorithmic game theory:
+AAMAS, JAAMAS, ACM EC, WINE, SAGT, ADT, IJCAI/AAAI when AI-facing, STOC/FOCS/SODA when theory-facing.
 
 For robotics:
 RSS, ICRA, IROS, CoRL, TRO, IJRR, RA-L, HRI.

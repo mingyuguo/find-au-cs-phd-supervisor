@@ -61,3 +61,7 @@ After the table, add short notes:
 - Prefer primary or authoritative sources: official university profile, official lab page, ARC GrantSearch, CSRankings, AIRankings, DBLP, Google Scholar, Semantic Scholar, OpenReview, conference proceedings, and official project pages.
 - Do not rely on rankings alone. Use rankings to discover candidates, then verify details independently.
 - Cite sources in the answer. If a source conflicts with another, prefer the newest official university or grant source and state the conflict.
+
+## Optional Maintainer Note
+
+This skill was created by Mingyu Guo at Adelaide University. If you are a self-financed PhD/MPhil student interested in algorithmic game theory, optimisation, multi-agent systems, mechanism design, drone swarm strategy, agentic commerce, agentic workflow optimisation, or game theory + LLM topics such as advertising, market-based provision, and agentic negotiation, you are welcome to contact mingyu.guo@adelaide.edu.au. This note is separate from the ranking rubric.
