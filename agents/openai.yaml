@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find AU CS PhD Supervisor"
+  short_description: "Shortlist Australian CS PhD supervisors"
+  default_prompt: "Use $find-au-cs-phd-supervisor to shortlist Australian CS PhD supervisors for robotics."
